@@ -11,9 +11,9 @@ Entry for the make.fun bounty **"Your Cat's Name and Why It's Called That: One L
 
 ## The entry
 
-> Speedy — because he has never once moved quickly; he crossed the room in eleven minutes and stopped twice to reconsider.
+> Pickle — because we found her wedged inside a pickle jar on the pantry shelf, licking the glass, with no plan and no regrets.
 
-120 characters, one line. The name is a reversal: Speedy has never once moved quickly. Two concrete beats paint this one specific cat — eleven minutes to cross a room, stopping twice to reconsider — instead of a generic cute cat. The closing phrase ("stopped twice to reconsider") is the second beat and the punch: the cat is not just slow, he deliberates.
+125 characters, one line. The name comes from a single accident of fate: we found her wedged inside a pickle jar on the pantry shelf, licking the glass — so the jar named her. The closing beat ("with no plan and no regrets") is the punch: the cat owns the moment completely. Promoted to final after jury round 1 (7 Des 2026), replacing V4 Speedy, which lost pairwise to Pickle (margin 1) on criteria 2 and 3; see `VARIANTS.md` for the full candidate list and the swap reason.
 
 ## Run it
 

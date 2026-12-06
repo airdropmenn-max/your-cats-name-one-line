@@ -5,11 +5,12 @@ Writes a single line giving a cat's name and why it is called that,
 to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt when that
 variable is set).
 
-The cat is Speedy. The name is a reversal: he has never once moved
-quickly. The line gives the name, the reason, and two concrete beats
-that paint this one specific cat - eleven minutes to cross a room,
-stopping twice to reconsider - instead of a generic cute cat. The
-second beat is the punch: the cat is not just slow, he deliberates.
+The cat is Pickle. The name comes from a single accident of fate: we
+found her wedged inside a pickle jar on the pantry shelf, licking the
+glass, with no plan and no regrets - so the jar named her. The line
+gives the name, the reason, and a concrete image that paints this one
+specific cat instead of a generic cute cat. The closing beat is the
+punch: no plan, no regrets.
 
 Standard library only. Deterministic: no network, no clock, no
 randomness, no input. Running it twice produces byte-identical output.
@@ -19,8 +20,8 @@ import os
 import sys
 
 LINE = (
-    "Speedy \u2014 because he has never once moved quickly; he crossed "
-    "the room in eleven minutes and stopped twice to reconsider."
+    "Pickle \u2014 because we found her wedged inside a pickle jar on "
+    "the pantry shelf, licking the glass, with no plan and no regrets."
 )
 
 
